@@ -1,135 +1,119 @@
-# DoriDeck usage examples
+## DoriDeck usage examples
 
 Some ideas for DoriDeck buttons.
 
-## Duplicate Current Flow
+### Duplicate Current Flow
 
 Duplicate the currently selected flow.
 
-## Remove Dynamics in All Flows
+### Remove Dynamics in All Flows
 
 Remove all dynamics from every flow in the project.
 
-## Run a Script or Action in All Flows
+DoriDeck → Command Sequence →
+`Edit.SelectAll
+Filter.Dynamics
+Edit.Delete`
 
-Run the same script, macro, or Dorico command in every flow.
+### Run a Script or Action in All Flows
 
-## Move Bar to Next System
+Run the same script or Dorico command in every flow.
+
+DoriDeck → Run Script(Command) → {script or command}
+Check `Apply to all Flows`
+
+### Move Bar to Next System
 
 DoriDeck → Run Command → `Page.MoveBarsToNextSystem`
 
-## Move Bar to Previous System
+### Move Bar to Previous System
 
 DoriDeck → Run Command → `Page.MoveBarsToPreviousSystem`
 
-## Remove Rests
+### Remove Rests
 
 DoriDeck → Run Command → `Edit.RemoveRests`
 
-## Keep Top Notes Only
+### Keep Top Notes Only
 
 Reduce selected chords to their highest notes.
 
 Useful for quickly creating a melody line from chordal material.
 
-## Keep Bottom Notes Only
+### Keep Bottom Notes Only
 
 Reduce selected chords to their lowest notes.
 
 Useful for extracting a bass line.
 
-## Remove Articulations
 
-Remove articulations from the current selection or from all flows.
-
-## Remove Playing Techniques
-
-Clear playing techniques from the selected music.
-
-## Remove Slurs
+### Remove Slurs
 
 Remove all slurs from the current selection.
 
-## Make Notes Voice 1
+DoriDeck → Command Sequence →
+`Edit.SelectAll
+Filter.Slurs
+Edit.Delete`
 
-Move selected notes into the first voice.
-
-## Swap Voices
+### Swap Voices
 
 Swap the selected music between voices.
 
-## Hide Stems
+DoriDeck → Run Command → `Edit.SwapVoices`
+
+### Hide/Show Stems
 
 Hide stems for selected notes.
+DoriDeck → Run Command → `Edit.ToggleHideStem`
 
-## Show Stems
-
-Restore stems for selected notes.
-
-## Force Stems Up
+### Force Stems Up
 
 Set the stems of selected notes to point upward.
+DoriDeck → Run Command → `Edit.StemForceDirection&ForcedVoiceDirection=Up`
 
-## Force Stems Down
+### Force Stems Down
 
 Set the stems of selected notes to point downward.
+DoriDeck → Run Command → `Edit.StemForceDirection&ForcedVoiceDirection=Down`
 
-## Add Cue
-
-Create a cue from another instrument using a predefined sequence of commands.
-
-## Add System Break
+### Add System Break
 
 Insert a system break at the selected rhythmic position.
 
-## Move Selected Bars to Next System
+DoriDeck → Run Command → `Edit.CreateSystemBreak`
 
-DoriDeck → Run Command → `Page.MoveBarsToNextSystem`
-
-## Move Selected Bars to Previous System
-
-DoriDeck → Run Command → `Page.MoveBarsToPreviousSystem`
-
-## Toggle Signposts
+### Toggle Signposts
 
 Show or hide signposts.
 
-## Toggle Invisibles
-
-Show or hide hidden items and other invisible notation elements.
-
-## Open Engraving Options
+### Open Engraving Options
 
 Open Engraving Options.
 
-## Open Notation Options
+DoriDeck → Run Command → `Engrave.Options`
 
-Open Notation Options for the current flow.
+### Open Notation Options
 
-## Open Layout Options
+Open Notation Options.
+DoriDeck → Run Command → `Project.Flow.NotationOptions`
 
-Open Layout Options for the current layout.
+### Open Layout Options
 
-## Transpose Up an Octave
+Open Layout Options.
+DoriDeck → Run Command → `Project.Layout.Options`
 
-Transpose the selected music up one octave.
+### Start/End entering tuplet
 
-## Transpose Down an Octave
+DoriDeck → Run Command → `NoteInput.StartTupletRun&Definition=3/2'
+and
+DoriDeck → Run Command → `NoteInput.EndTupletRun'
 
-Transpose the selected music down one octave.
-
-## Transpose by a Preset Interval
-
-Create separate buttons for commonly used intervals, such as:
-
-* Up a major second
-* Down a major second
-* Up a perfect fourth
-* Down a perfect fifth
-
-## Add a Specific Dynamic
+### Add a Specific Dynamic
 
 Create dedicated buttons for frequently used dynamics:
+
+DoriDeck → Run Command → `NoteInput.CreateDynamic?Definition={pp|p|mp|f|etc}`
 
 * `pp`
 * `p`
@@ -138,7 +122,7 @@ Create dedicated buttons for frequently used dynamics:
 * `f`
 * `ff`
 
-## Add Common Playing Techniques
+### Add Common Playing Techniques
 
 Create buttons for frequently used techniques, such as:
 
@@ -149,7 +133,7 @@ Create buttons for frequently used techniques, such as:
 * Sul ponticello
 * Sul tasto
 
-## Add Common Ornaments
+### Add Common Ornaments
 
 Create buttons for:
 
@@ -158,7 +142,7 @@ Create buttons for:
 * Turn
 * Tremolo
 
-## Add Common Text
+### Add Common Text
 
 Insert frequently used staff or system text, such as:
 
@@ -169,7 +153,3 @@ Insert frequently used staff or system text, such as:
 * Simile
 * Optional
 * Cue
-
-## Open the Jump Bar with a Preset Query
-
-Open the Jump Bar and enter a predefined command or search term.
