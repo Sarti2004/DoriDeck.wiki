@@ -2,6 +2,8 @@
 
 It lets you run Dorico commands, recorded macros, action sequences, and custom Lua code with a button press. The goal is simple: spend less time digging through menus or remembering shortcuts, and more time working on the music.
 
+You are not tied to dedicated hardware, either. DoriDeck can be used from any phone or tablet that can run the Macro Deck client, and you can also open your deck in a web browser. An old phone on your desk can work just as well as a dedicated button controller.
+
 There are already several good ways to use a Stream Deck or similar controller with Dorico. DoriDeck takes a slightly different approach, with an emphasis on flexibility and building your own workflows.
 
 ### Run commands without creating shortcuts first
@@ -69,3 +71,22 @@ A few examples:
 * Add commonly used dynamics, playing techniques, ornaments, or text.
 * Combine Dorico actions with keyboard shortcuts and other Macro Deck extensions.
 * Run reusable Lua actions with values supplied by the button.
+
+## Compatibility and limitations
+
+DoriDeck runs through Macro Deck on a Windows computer, but the controller itself does not have to be a Windows device. You can use a phone, tablet, another computer, or a web browser to access your deck.
+
+This means you do not need to buy a dedicated Stream Deck or similar controller. A spare phone or tablet can become a practical Dorico control surface.
+
+Keep the following in mind:
+
+* Dorico and the Macro Deck server must be running on the Windows computer.
+* The controlling device must be able to connect to the Macro Deck server.
+* Some commands depend on the installed Dorico version or edition.
+* DoriDeck uses an unofficial Dorico API through Dorico.Net.
+* Internal commands may change, stop working, or be disabled in a future Dorico update.
+* Recorded macros are limited by the actions Dorico exposes to its scripting system.
+* Automated actions can make large changes very quickly.
+
+It is a good idea to save or back up your project before testing new command sequences, Lua scripts, or all-flows actions.
+
