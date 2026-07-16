@@ -13,6 +13,8 @@ A DoriDeck button can call a Dorico command or recorded macro directly.
 You do not have to assign a keyboard shortcut in Dorico before the command can be used. This is especially handy for commands you only use occasionally, or when you are running out of sensible key combinations.
 
 Of course, you can still add a keyboard shortcut to the same Macro Deck button when that is useful. DoriDeck actions can live alongside keyboard input and actions from other extensions.
+> **Note:** There is no need to switch between the **Setup**, **Notation**, **Engrave** and **Playing** views when using DoriDeck commands. Commands are executed regardless of the currently active view. For example, you do not need to switch to **Engrave** mode to insert a system break or move measures to the next or previous system.
+
 
 ### Put several actions on one button
 
