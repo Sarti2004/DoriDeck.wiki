@@ -43,6 +43,12 @@ This appears to be a fairly unusual feature among the currently available Dorico
 
 As with any project-wide automation, save your project before running an unfamiliar action across all flows.
 
+### Replace Dynamics Throughout the Score
+
+Replace every occurrence of one dynamic with another across the entire score with a single button click.
+
+For example, replace all `mp` dynamics with `mf`.
+
 ### Use raw Lua when the built-in actions are not enough
 
 Advanced users can save raw Lua code directly inside an action.
@@ -70,6 +76,7 @@ A few examples:
 * Force stems up or down.
 * Insert system or frame breaks.
 * Open Engraving, Notation, or Layout Options.
+* Replace all "mp" (or any other) dynamics with "mf".
 * Add commonly used dynamics, playing techniques, ornaments, or text.
 * Combine Dorico actions with keyboard shortcuts and other Macro Deck extensions.
 * Run reusable Lua actions with values supplied by the button.
