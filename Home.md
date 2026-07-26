@@ -71,6 +71,7 @@ The target lyric line can be selected in the action configuration. It can also b
 (Verse 2)
 (Chorus)
 ```
+To assign multiple words to a single note or exclude some words from syllabification, wrap it in brackets: "(words with space or hyphen)".
 
 ### Use raw Lua when the built-in actions are not enough
 
