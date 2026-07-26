@@ -43,11 +43,34 @@ This appears to be a fairly unusual feature among the currently available Dorico
 
 As with any project-wide automation, save your project before running an unfamiliar action across all flows.
 
-### Replace Dynamics Throughout the Score
+### Replace Dynamics or Playing Technique Throughout the Score
 
 Replace every occurrence of one dynamic with another across the entire score with a single button click.
 
-For example, replace all `mp` dynamics with `mf`.
+For example, replace all `mp` with `mf` or `portato` with `marcato`.
+
+### Syllabify and paste lyrics into Dorico
+
+The **Insert Lyrics** action lets you prepare and insert lyrics directly from the clipboard. It can automatically divide words into syllables and paste the resulting lyrics at the currently selected position in Dorico — there is no need to enter each syllable one by one.
+
+Three operating modes are available:
+
+1. **Syllabify and Insert**
+   Syllabifies the text currently stored in the clipboard, then immediately inserts it into Dorico at the selected position.
+
+2. **Syllabify Only**
+   Syllabifies the clipboard text without inserting it. The processed text remains available for later use or for manual insertion into Dorico.
+
+3. **Insert Only**
+   Inserts the lyrics currently stored in the clipboard into Dorico with a single button press (you need manually prepare the text).
+
+The target lyric line can be selected in the action configuration. It can also be specified directly in the clipboard text by adding a token in parentheses, such as:
+
+```text
+(Verse 1)
+(Verse 2)
+(Chorus)
+```
 
 ### Use raw Lua when the built-in actions are not enough
 
@@ -80,6 +103,7 @@ A few examples:
 * Add commonly used dynamics, playing techniques, ornaments, or text.
 * Combine Dorico actions with keyboard shortcuts and other Macro Deck extensions.
 * Run reusable Lua actions with values supplied by the button.
+* Automatically syllabify clipboard text and insert it into a selected verse or chorus lyric line.
 
 ## Compatibility and limitations
 
