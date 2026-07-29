@@ -6,7 +6,7 @@ Some ideas for DoriDeck buttons.
 
 Duplicate the currently selected flow.
 
-### Re-spell note
+### Respell notes
 
 DoriDeck → Command → `NoteInput.TransposeOrAddNotesToSelection?Definition=c#=db,db=c#,d#=eb,eb=d#,e#=f,f=e#,f#=gb,gb=f#,g#=ab,ab=g#,a#=bb,bb=a#,b#=c,c=b#,fb=e,e=fb,cb=b,b=cb`
 
@@ -15,16 +15,17 @@ DoriDeck → Command → `NoteInput.TransposeOrAddNotesToSelection?Definition=c#
 Remove all dynamics from every flow in the project.
 
 DoriDeck → Command Sequence →
-`Edit.SelectAll
-Filter.Dynamics
-Edit.Delete`
+`Edit.SelectAll`
+`Filter.Dynamics`
+`Edit.Delete`
 
 ### Run a Script or Action in All Flows
 
 Run the same script or Dorico command in every flow.
 
 DoriDeck → Run Script(Command) → {script or command}
-Check `Apply to all Flows`
+
+Check `Apply to all Flows` checkbox
 
 ### Move Bar to Next System
 
@@ -56,9 +57,9 @@ Useful for extracting a bass line.
 Remove all slurs from the current selection.
 
 DoriDeck → Command Sequence →
-`Edit.SelectAll
-Filter.Slurs
-Edit.Delete`
+`Edit.SelectAll`
+`Filter.Slurs`
+`Edit.Delete`
 
 ### Swap Voices
 
@@ -74,12 +75,12 @@ DoriDeck → Run Command → `Edit.ToggleHideStem`
 ### Force Stems Up
 
 Set the stems of selected notes to point upward.
-DoriDeck → Run Command → `Edit.StemForceDirection&ForcedVoiceDirection=Up`
+DoriDeck → Run Command → `Edit.StemForceDirection?ForcedVoiceDirection=Up`
 
 ### Force Stems Down
 
 Set the stems of selected notes to point downward.
-DoriDeck → Run Command → `Edit.StemForceDirection&ForcedVoiceDirection=Down`
+DoriDeck → Run Command → `Edit.StemForceDirection?ForcedVoiceDirection=Down`
 
 ### Add System Break
 
@@ -90,6 +91,8 @@ DoriDeck → Run Command → `Edit.CreateSystemBreak`
 ### Toggle Signposts
 
 Show or hide signposts.
+
+DoriDeck → Run Command → `View.ToggleSuppressSignposts`
 
 ### Open Engraving Options
 
@@ -109,11 +112,15 @@ DoriDeck → Run Command → `Project.Layout.Options`
 
 ### Start/End entering tuplet
 
-DoriDeck → Run Command → `NoteInput.StartTupletRun&Definition=3/2'
-and
-DoriDeck → Run Command → `NoteInput.EndTupletRun'
+DoriDeck → Run Command → `NoteInput.StartTupletRun?Definition=3/2`
 
-### Add a Specific Dynamic
+and
+
+DoriDeck → Run Command → `NoteInput.EndTupletRun`
+
+You can also create a variable and bind it to the button. It will automatically switch between the two modes.
+
+### Add or replace a Specific Dynamic
 
 Create dedicated buttons for frequently used dynamics:
 
@@ -126,7 +133,7 @@ DoriDeck → Run Command → `NoteInput.CreateDynamic?Definition={pp|p|mp|f|etc}
 * `f`
 * `ff`
 
-### Add Common Playing Techniques
+### Add or replace Common Playing Techniques
 
 Create buttons for frequently used techniques, such as:
 
@@ -146,7 +153,7 @@ Create buttons for:
 * Turn
 * Tremolo
 
-### Add Common Text
+### Add or replace Common Text
 
 Insert frequently used staff or system text, such as:
 
