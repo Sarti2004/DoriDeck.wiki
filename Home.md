@@ -73,6 +73,12 @@ The target lyric line can be selected in the action configuration. It can also b
 ```
 To assign multiple words to a single note or exclude some words from syllabification, wrap it in brackets: "(words with space or hyphen)".
 
+### Custom Rehearsal Marks (Section Headers)
+Insert reusable rehearsal marks that combine an enclosed rehearsal letter with custom section text underneath, such as “VERSE,” “CHORUS,” or “BRIDGE.” A DoriDeck action can automate the repeated setup and make commercial chart section headers faster to create.
+
+### Respell Note
+Respell the selected note enharmonically with a single button-shortcut press—for example, change F♯ to G♭
+
 ### Use raw Lua when the built-in actions are not enough
 
 Advanced users can save raw Lua code directly inside an action.
