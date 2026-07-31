@@ -105,6 +105,9 @@ A few examples:
 * Combine Dorico actions with keyboard shortcuts and other Macro Deck extensions.
 * Run reusable Lua actions with values supplied by the button.
 * Automatically syllabify clipboard text and insert it into a selected verse or chorus lyric line.
+* Respell Note — Change a selected note to its enharmonic equivalent with one press.
+* Create Pickup Measure — An easier way to create a pickup measure.
+* Custom Rehearsal Marks — Insert section headers such as Verse, Chorus, or Bridge.
 
 ## Compatibility and limitations
 
