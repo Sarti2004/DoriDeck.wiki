@@ -8,16 +8,19 @@ Duplicate the currently selected flow.
 
 ### Respell notes
 
-DoriDeck → Command → `NoteInput.TransposeOrAddNotesToSelection?Definition=c#=db,db=c#,d#=eb,eb=d#,e#=f,f=e#,f#=gb,gb=f#,g#=ab,ab=g#,a#=bb,bb=a#,b#=c,c=b#,fb=e,e=fb,cb=b,b=cb`
+DoriDeck → Command →   
+`NoteInput.TransposeOrAddNotesToSelection?Definition=c#=db,db=c#,d#=eb,eb=d#,e#=f,f=e#,f#=gb,gb=f#,g#=ab,ab=g#,a#=bb,bb=a#,b#=c,c=b#,fb=e,e=fb,cb=b,b=cb`
 
 ### Remove Dynamics in All Flows
 
 Remove all dynamics from every flow in the project.
 
-DoriDeck → Command Sequence →
-`Edit.SelectAll`
-`Filter.Dynamics`
+DoriDeck → Command Sequence →  
+`Edit.SelectAll`  
+`Filter.Dynamics`  
 `Edit.Delete`
+
+Check `Apply to all Flows` checkbox
 
 ### Run a Script or Action in All Flows
 
@@ -57,9 +60,9 @@ Useful for extracting a bass line.
 Remove all slurs from the current selection.
 
 DoriDeck → Command Sequence →
-`Edit.SelectAll`
-`Filter.Slurs`
-`Edit.Delete`
+`Edit.SelectAll`  
+`Filter.Slurs`  
+`Edit.Delete`  
 
 ### Swap Voices
 
@@ -124,7 +127,8 @@ You can also create a variable and bind it to the button. It will automatically 
 
 Create dedicated buttons for frequently used dynamics:
 
-DoriDeck → Run Command → `NoteInput.CreateDynamic?Definition={pp|p|mp|f|etc}`
+DoriDeck → Run Command →   
+`NoteInput.CreateDynamic?Definition={pp|p|mp|f|etc}`
 
 * `pp`
 * `p`
@@ -137,12 +141,16 @@ DoriDeck → Run Command → `NoteInput.CreateDynamic?Definition={pp|p|mp|f|etc}
 
 Create buttons for frequently used techniques, such as:
 
+DoriDeck → Run Command →   
+`NoteInput.CreatePlayingTechnique?Definition={ped|pizz|etc..}&UseLocalOverride=0`
+
 * Pizzicato
 * Arco
 * Mute
 * Open
 * Sul ponticello
 * Sul tasto
+* Pedal
 
 ### Add Common Ornaments
 
@@ -164,3 +172,21 @@ Insert frequently used staff or system text, such as:
 * Simile
 * Optional
 * Cue
+
+### Other helpful scripts from the Dorico forum, use in Command Sequence Action
+### Activate/disable playback:
+
+`Edit.SelectAll`  
+`Filter.NotesAndChords`  
+`UI.InvokePropertyEnableSwitch?Type=kEventMuted&Value=false` or `UI.InvokePropertyEnableSwitch?Type=kEventMuted&Value=kAlways`
+
+### Coordination lines
+`Edit.CreateCoordinationLine`  
+`UI.InvokePropertyChangeValue?Type=kCoordinationLineEndDy&Value=10`  
+`UI.InvokePropertyChangeValue?Type=kCoordinationLineStartDy&Value=-10`
+
+### Artificial harmonic
+`UI.InvokePropertyChangeValue?Type=kNoteHarmonicType&Value=kArtificial`  
+`UI.InvokePropertyChangeValue?Type=kNoteHarmonic&Value=4`
+
+
