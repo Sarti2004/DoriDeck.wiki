@@ -79,6 +79,9 @@ Insert reusable rehearsal marks that combine an enclosed rehearsal letter with c
 ### Respell Note
 Respell the selected note enharmonically with a single button-shortcut press—for example, change F♯ to G♭
 
+### Choir Reduction
+Create a piano version of a choir score using cues in one click
+
 ### Use raw Lua when the built-in actions are not enough
 
 Advanced users can save raw Lua code directly inside an action.
