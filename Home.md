@@ -74,13 +74,14 @@ The target lyric line can be selected in the action configuration. It can also b
 To assign multiple words to a single note or exclude some words from syllabification, wrap it in brackets: "(words with space or hyphen)".
 
 ### Custom Rehearsal Marks (Section Headers)
-Insert reusable rehearsal marks that combine an enclosed rehearsal letter with custom section text underneath, such as “VERSE,” “CHORUS,” or “BRIDGE.” A DoriDeck action can automate the repeated setup and make commercial chart section headers faster to create.
+Insert reusable rehearsal marks that combine an enclosed rehearsal letter with custom section text underneath, such as “VERSE,” “CHORUS,” or “BRIDGE.” A DoriDeck action can automate the repeated setup and make commercial chart section headers with one click.
 
 ### Respell Note
 Respell the selected note enharmonically with a single button-shortcut press—for example, change F♯ to G♭
 
 ### Choir Reduction
-Create a piano version of a choir score using cues in one click
+Create a piano version of a choir score using cues in one click.
+Usage: Select the rest on the top piano staff and press the action button; extend the cues as needed.
 
 ### Use raw Lua when the built-in actions are not enough
 
@@ -115,7 +116,7 @@ A few examples:
 * Run reusable Lua actions with values supplied by the button.
 * Automatically syllabify clipboard text and insert it into a selected verse or chorus lyric line.
 * Respell Note — Change a selected note to its enharmonic equivalent with one press.
-* Create Pickup Measure — An easier way to create a pickup measure.
+* Create Pickup Measure — create a pickup measure with one click.
 * Custom Rehearsal Marks — Insert section headers such as Verse, Chorus, or Bridge.
 
 ## Compatibility and limitations
