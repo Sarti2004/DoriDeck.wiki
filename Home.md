@@ -47,7 +47,7 @@ As with any project-wide automation, save your project before running an unfamil
 
 Replace every occurrence of one dynamic with another across the entire score with a single button click.
 
-For example, replace all `mp` with `mf` or `portato` with `marcato`.
+For example, replace all `mp` with `mf` or `portato` with `marcato`. [Demo](https://youtu.be/LcNNkHo9h6g)
 
 ### Syllabify and paste lyrics into Dorico
 
@@ -71,17 +71,18 @@ The target lyric line can be selected in the action configuration. It can also b
 (Verse 2)
 (Chorus)
 ```
-To assign multiple words to a single note or exclude some words from syllabification, wrap it in brackets: "(words with space or hyphen)".
+To assign multiple words to a single note or exclude some words from syllabification, wrap it in brackets: "(words with space or hyphen)". [Demo](https://youtu.be/lL4ngT1vsEU)
 
 ### Custom Rehearsal Marks (Section Headers)
-Insert reusable rehearsal marks that combine an enclosed rehearsal letter with custom section text underneath, such as “VERSE,” “CHORUS,” or “BRIDGE.” A DoriDeck action can automate the repeated setup and make commercial chart section headers with one click.
+Insert reusable rehearsal marks that combine an enclosed rehearsal letter with custom section text underneath, such as “VERSE,” “CHORUS,” or “BRIDGE.” A DoriDeck action can automate the repeated setup and make commercial chart section headers with one click. [Demo](https://youtu.be/_0mhXgfU0Mk?t=24)
 
 ### Respell Note
-Respell the selected note enharmonically with a single button-shortcut press—for example, change F♯ to G♭
+Respell the selected note enharmonically with a single button-shortcut press—for example, change F♯ to G♭. [Demo](https://www.youtube.com/watch?v=_0mhXgfU0Mk) 
 
 ### Choir Reduction
 Create a piano version of a choir score using cues in one click.
-Usage: Select the rest on the top piano staff and press the action button; extend the cues as needed.
+
+Usage: Select the rest on the top piano staff and press the action button; extend the cues as needed. [Demo](https://youtu.be/SSDBzRaEy20)
 
 ### Use raw Lua when the built-in actions are not enough
 
@@ -116,7 +117,7 @@ A few examples:
 * Run reusable Lua actions with values supplied by the button.
 * Automatically syllabify clipboard text and insert it into a selected verse or chorus lyric line.
 * Respell Note — Change a selected note to its enharmonic equivalent with one press.
-* Create Pickup Measure — create a pickup measure with one click.
+* Create Pickup Measure — create a pickup measure with one click. [Demo](https://youtu.be/_0mhXgfU0Mk?t=17)
 * Custom Rehearsal Marks — Insert section headers such as Verse, Chorus, or Bridge.
 
 ## Compatibility and limitations
