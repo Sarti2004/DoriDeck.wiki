@@ -113,12 +113,17 @@ To use it, create a folder in Macro Deck and select **Piano keyboard** as its vi
 
 ### Note Duration Pad
 To use it, create a folder in Macro Deck and select **Note Duration Pad** as its view.
+
+**Long-press actions:**
+- **Note duration buttons:** Enter dotted notes.
+- **Left/Right arrows:** Move the cursor backward or forward by one bar.
+
 <img width="500"  alt="Note Duration Pad View" src="https://github.com/user-attachments/assets/6b363504-b1f8-4d2f-b7be-7a656d814581" />
 
 
 ## Trigger actions from a MIDI keyboard
 
-With [MIDI Router](https://github.com/Sarti2004/MIDI-Router) installed and running, keys on your MIDI keyboard can trigger DoriDeck actions.
+With [MIDI Router](https://github.com/Sarti2004/MIDI-Router) installed and running, keys on your MIDI keyboard can trigger DoriDeck actions. [Demo](https://youtu.be/5MIznpcDjWo)
 
 
 
