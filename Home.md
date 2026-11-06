@@ -128,6 +128,9 @@ With [MIDI Router](https://github.com/Sarti2004/MIDI-Router) installed and runni
 
 
 While MIDI Router is in the "Control" mode, pressing a mapped key runs its action instead of sending the note to Dorico. In any other mode, notes reach Dorico as usual.
+
+DoriDeck provides a simplified MIDI key configuration interface. To access it, navigate to Integrations → DoriDeck → MIDI Keys.
+
 ## What can I build with it?
 
 A few examples:
